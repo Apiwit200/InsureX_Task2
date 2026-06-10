@@ -1,0 +1,55 @@
+Available MCP tools: ['list_insurance_leads', 'save_insurance_lead']
+Save result is error: False
+Save result payload: {
+  "_meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lead_id\": 7,\n  \"thread_id\": \"demo-mcp-smoke-6785ffe3\",\n  \"name\": \"ลูกค้าทดสอบ MCP\",\n  \"occupation\": \"วิศวกร\",\n  \"income\": 55000.0,\n  \"phone\": \"0899999999\",\n  \"interested_product\": \"คุ้มมั่งมี 18/9\",\n  \"created_at\": \"2026-06-10T07:36:36.551959+00:00\",\n  \"updated_at\": \"2026-06-10T07:36:36.551959+00:00\"\n}",
+      "annotations": null,
+      "_meta": null
+    }
+  ],
+  "structuredContent": {
+    "lead_id": 7,
+    "thread_id": "demo-mcp-smoke-6785ffe3",
+    "name": "ลูกค้าทดสอบ MCP",
+    "occupation": "วิศวกร",
+    "income": 55000.0,
+    "phone": "0899999999",
+    "interested_product": "คุ้มมั่งมี 18/9",
+    "created_at": "2026-06-10T07:36:36.551959+00:00",
+    "updated_at": "2026-06-10T07:36:36.551959+00:00"
+  },
+  "isError": false
+}
+List result is error: False
+List result payload: {
+  "_meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lead_id\": 7,\n  \"thread_id\": \"demo-mcp-smoke-6785ffe3\",\n  \"name\": \"ลูกค้าทดสอบ MCP\",\n  \"occupation\": \"วิศวกร\",\n  \"income\": 55000.0,\n  \"phone\": \"0899999999\",\n  \"interested_product\": \"คุ้มมั่งมี 18/9\",\n  \"created_at\": \"2026-06-10T07:36:36.551959+00:00\",\n  \"updated_at\": \"2026-06-10T07:36:36.551959+00:00\"\n}",
+      "annotations": null,
+      "_meta": null
+    }
+  ],
+  "structuredContent": {
+    "result": [
+      {
+        "lead_id": 7,
+        "thread_id": "demo-mcp-smoke-6785ffe3",
+        "name": "ลูกค้าทดสอบ MCP",
+        "occupation": "วิศวกร",
+        "income": 55000.0,
+        "phone": "0899999999",
+        "interested_product": "คุ้มมั่งมี 18/9",
+        "created_at": "2026-06-10T07:36:36.551959+00:00",
+        "updated_at": "2026-06-10T07:36:36.551959+00:00"
+      }
+    ]
+  },
+  "isError": false
+}
+
+MCP Streamable HTTP smoke test: PASS

@@ -1,0 +1,57 @@
+[
+  {
+    "document_id": "savings_18_9",
+    "product_name_th": "คุ้มมั่งมี 18/9",
+    "category": "savings_endowment",
+    "filename": "01_savings_18_9.pdf",
+    "download_status": "existing_file",
+    "size_kb": 829.01,
+    "sha256": "40ee2835cce01054c38e25e69e58ad47d9eb0b8a03cc039ee2672597a9cf6c19",
+    "local_path": "/home/micml/Documents/InsureX_Task2/data/brochures/01_savings_18_9.pdf",
+    "source_url": "https://cdn.scbprotect.co.th/SCBPT%20Brochure%20Content%20for%20Savings%2018-9_241267.pdf"
+  },
+  {
+    "document_id": "pension_85_55",
+    "product_name_th": "คุ้มบำนาญ 85/55",
+    "category": "retirement_pension",
+    "filename": "02_pension_85_55.pdf",
+    "download_status": "existing_file",
+    "size_kb": 1384.71,
+    "sha256": "adeb915a5d3b03252ecf494b8960673c1c4263f05db6ddd2f0f716d04679d78b",
+    "local_path": "/home/micml/Documents/InsureX_Task2/data/brochures/02_pension_85_55.pdf",
+    "source_url": "https://cdn.scbprotect.co.th/Brochure%20%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B8%9A%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%8D%202022.pdf"
+  },
+  {
+    "document_id": "health_extra_for_kids",
+    "product_name_th": "คุ้มรักษาเหมาจ่าย เอ็กซ์ตร้า ฟอร์คิดส์",
+    "category": "child_health",
+    "filename": "03_health_extra_for_kids.pdf",
+    "download_status": "existing_file",
+    "size_kb": 794.84,
+    "sha256": "7ae99884d0be62a7ccea6b31f211901666946230c909834d81497f38d9cc7359",
+    "local_path": "/home/micml/Documents/InsureX_Task2/data/brochures/03_health_extra_for_kids.pdf",
+    "source_url": "https://cdn.scbprotect.co.th/Brochure%20%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%88%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%81%E0%B8%95%E0%B8%A3%E0%B9%89%E0%B8%B2%20%E0%B8%9F%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B9%8C%202022_compressed.pdf"
+  },
+  {
+    "document_id": "whole_life_99_99",
+    "product_name_th": "แบบตลอดชีพ 99/99",
+    "category": "whole_life",
+    "filename": "04_whole_life_99_99.pdf",
+    "download_status": "existing_file",
+    "size_kb": 324.55,
+    "sha256": "9920040ec4a55b46efdea46dca1613178d1fb3a0ccb732e8d2896580469d15b3",
+    "local_path": "/home/micml/Documents/InsureX_Task2/data/brochures/04_whole_life_99_99.pdf",
+    "source_url": "https://cdn.scbprotect.co.th/Brochure%20%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%95%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%8A%E0%B8%B5%E0%B8%9E%2099_99.pdf"
+  },
+  {
+    "document_id": "khum_cheewa",
+    "product_name_th": "คุ้มชีวา",
+    "category": "life_protection_with_riders",
+    "filename": "05_khum_cheewa.pdf",
+    "download_status": "existing_file",
+    "size_kb": 275.98,
+    "sha256": "c7f646ae3a07c60c20d04f01ee14b6dc37359bae6f14861e196119819b269e74",
+    "local_path": "/home/micml/Documents/InsureX_Task2/data/brochures/05_khum_cheewa.pdf",
+    "source_url": "https://cdn.scbprotect.co.th/Brochure%20%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B2%202022.pdf"
+  }
+]
